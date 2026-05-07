@@ -1,0 +1,8 @@
+sun
+dog
+cat
+pen
+book
+apple
+bat
+fish

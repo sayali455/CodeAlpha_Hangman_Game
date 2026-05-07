@@ -1,0 +1,8 @@
+planet
+school
+orange
+garden
+laptop
+python
+robot
+banana

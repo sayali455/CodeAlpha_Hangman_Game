@@ -1,0 +1,20 @@
+# Easy
+sun
+cat
+dog
+apple
+tiger
+
+# Medium
+python
+robot
+planet
+garden
+school
+
+# Hard
+algorithm
+microprocessor
+cybersecurity
+encyclopedia
+artificial
